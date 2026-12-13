@@ -5,7 +5,6 @@
 -->
 
 <h2 align="center">Hi, I'm Kelvin 👋</h2>
-<p align="center"><i>Ping on GitHub · Computer Science at CIT-U · Cebu, Philippines</i></p>
 
 <p align="center">
   I make multiplayer games, build AI automations, and design the apps I work on.<br>
@@ -31,7 +30,6 @@
 | **TrashDash** · 2025 | Six-player multiplayer racing game built around a cleanup mission | 🥇 National Champion, 2025 DOST National Esports Game Dev Challenge |
 | **Kare-N-Deria** · 2026 | Competitive cooking game set in a Filipino carinderia, made in Godot | Finalist, 2026 DOST 7 Regional Game Development Challenge |
 | **ATAMAN** · 2026 | Telehealth app for Naga City: symptom checks, video consults, prescription safeguards. Code: [mobile](https://github.com/Pinghtdog/Ataman-Mobile) · [web](https://github.com/Pinghtdog/Ataman-Web) | Finalist, Naga City Mayoral Hackathon · Top 11, ASEAN AI Hackathon (Health Track) |
-| **Jurnee** | Cebu travel app that plans a trip from your mood (Figma) | |
 
 Full write-ups are on my [tech portfolio](https://kelvin-portfolio-kappa.vercel.app/). Screens and videos are on my [creatives page](https://kelvin-portfolio-kappa.vercel.app/creatives.html).
 
