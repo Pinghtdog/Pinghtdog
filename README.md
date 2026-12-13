@@ -7,8 +7,7 @@
 <h2 align="center">Hi, I'm Kelvin 👋</h2>
 
 <p align="center">
-  I make multiplayer games, build AI automations, and design the apps I work on.<br>
-  My team's game <b>TrashDash</b> won the 2025 DOST National Esports Game Dev Challenge.
+ Check me out below!
 </p>
 
 <p align="center">
