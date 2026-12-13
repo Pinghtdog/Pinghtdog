@@ -4,7 +4,8 @@
 <br>
 
 
-<p align="center"> Currently relearning HTML, CSS, JavaScript and learning Python & React 👌🏻 </p>
+<p align="center"> Currently relearning HTML, CSS, JavaScript and learning Python & React 👌🏻
+check me out on https://kelvin-portfolio-kappa.vercel.app/creatives.html </p>
 
 <h1 align="center"> 💻 Tech Stack </h1>
 <br>
